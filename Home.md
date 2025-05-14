@@ -1,5 +1,3 @@
-# Tuiter Challenge – Documentación técnica
-
 Este repositorio documenta las decisiones arquitectónicas, tecnológicas y de diseño de la aplicación "Tuiter Challenge".
 
 A continuación, se detalla el contenido disponible:
